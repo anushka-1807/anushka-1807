@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,40:12162B,100:1B1040&text=Anushka%20Singh&fontColor=00F5A0&fontSize=58&fontAlignY=40&desc=SDE%20Trainee%20%40%20Novelvox%20%C2%B7%20Java%20Backend%20%26%20Full-Stack%20Developer&descColor=C9D1D9&descSize=18&descAlignY=60" alt="Anushka Singh" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=header&height=250&color=0:0D1117,40:12162B,100:1B1040&text=Anushka%20Singh&fontColor=00F5A0&fontSize=58&fontAlignY=40&desc=SDE%20Trainee%20at%20Novelvox%20%C2%B7%20Java%20Backend%20%C2%B7%20Full-Stack&descColor=C9D1D9&descSize=18&descAlignY=60" alt="Anushka Singh" />
 
 <a href="https://github.com/anushka-1807">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00D9F5&center=true&vCenter=true&width=760&height=40&lines=SDE+Trainee+%40+Novelvox+%C2%B7+Java+Backend+%26+Full-Stack;Spring+Boot+3+%C2%B7+Spring+Security+6+%C2%B7+React+%C2%B7+MySQL;B.Tech+CSE+%C2%B7+SGPA+9.0+%2F+10+%C2%B7+100%2B+DSA+on+LeetCode;Runner-up+%C2%B7+GDG+CodeRush+AI+Hackathon" alt="Typing animation" />
@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Novelvox-SDE_Trainee-0D1117?style=for-the-badge&color=00F5A0&labelColor=0D1117" alt="SDE Trainee at Novelvox" />
+<img src="https://img.shields.io/badge/Novelvox-SDE_Trainee-7B2FF7?style=for-the-badge&labelColor=0D1117" alt="SDE Trainee at Novelvox" />
 <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5A0" alt="Java" />
 <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=00D9F5" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=7B2FF7" alt="React" />
