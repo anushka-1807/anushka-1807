@@ -153,7 +153,6 @@ anushka@dev:~$ echo $MOTTO
 <img src="https://img.shields.io/badge/Java_21-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5A0" alt="Java 21" />
 <img src="https://img.shields.io/badge/Spring_Boot_3-0D1117?style=for-the-badge&logo=springboot&logoColor=00D9F5" alt="Spring Boot 3" />
 <img src="https://img.shields.io/badge/Spring_Security_6-0D1117?style=for-the-badge&logo=springsecurity&logoColor=7B2FF7" alt="Spring Security 6" />
-<img src="https://badgen.net/badge/Swagger/UI/0D1117?icon=terminal&labelColor=0D1117&color=00F5A0" alt="Swagger UI" />
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00D9F5" alt="MySQL" />
 <img src="https://img.shields.io/badge/JUnit_5-0D1117?style=for-the-badge&logo=junit5&logoColor=F107A3" alt="JUnit 5" />
 <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00D9F5" alt="Docker" />
