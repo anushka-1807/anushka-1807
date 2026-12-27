@@ -9,16 +9,17 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=header&height=250&color=0:0D1117,40:12162B,100:1B1040&text=Anushka%20Singh&fontColor=00F5A0&fontSize=58&fontAlignY=40&desc=SDE%20Trainee%20at%20Novelvox%20%C2%B7%20Java%20Backend%20%C2%B7%20Full-Stack&descColor=C9D1D9&descSize=18&descAlignY=60" alt="Anushka Singh" />
 
 <a href="https://github.com/anushka-1807">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00D9F5&center=true&vCenter=true&width=760&height=40&lines=SDE+Trainee+%40+Novelvox+%C2%B7+Java+Backend+%26+Full-Stack;Spring+Boot+3+%C2%B7+Spring+Security+6+%C2%B7+React+%C2%B7+MySQL;B.Tech+CSE+%C2%B7+SGPA+9.0+%2F+10+%C2%B7+100%2B+DSA+on+LeetCode;Runner-up+%C2%B7+GDG+CodeRush+AI+Hackathon" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00D9F5&center=true&vCenter=true&width=760&height=40&lines=SDE+Trainee+%40+Novelvox+%C2%B7+Java+Backend+%26+Full-Stack;Spring+Boot+3+%C2%B7+Spring+Security+6+%C2%B7+REST+APIs+%C2%B7+Docker;B.Tech+CSE+%C2%B7+SGPA+9.0+%2F+10+%C2%B7+100%2B+DSA+on+LeetCode;Runner-up+%C2%B7+GDG+CodeRush+AI+Hackathon" alt="Typing animation" />
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Novelvox-SDE_Trainee-7B2FF7?style=for-the-badge&labelColor=0D1117" alt="SDE Trainee at Novelvox" />
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5A0" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=00D9F5" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Java_21-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5A0" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_Boot_3-0D1117?style=for-the-badge&logo=springboot&logoColor=00D9F5" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=7B2FF7" alt="React" />
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00D9F5" alt="MySQL" />
+<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00F5A0" alt="Docker" />
 <img src="https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=F107A3" alt="Firebase" />
 
 <br/><br/>
@@ -47,8 +48,8 @@ anushka@dev:~$ cat profile.json
 {
   "role": "SDE Trainee @ Novelvox (Nov 2026 - Present)",
   "education": "B.Tech CSE @ SRMCEM, Lucknow (2023 - 2027) | SGPA 9.0 / 10",
-  "core_stack": ["Java", "Spring Boot 3", "Spring Security 6", "Spring Data JPA", "React.js", "MySQL"],
-  "focus": ["REST APIs", "Auth & Security", "Layered Architecture", "Cloud Deployment"],
+  "core_stack": ["Java 21", "Spring Boot 3", "Spring Security 6", "Spring Data JPA", "React.js", "MySQL", "Docker"],
+  "focus": ["REST APIs & OpenAPI", "RBAC & Auth", "Automated Testing", "Layered Architecture", "Cloud Deployment"],
   "highlights": ["Runner-up, GDG CodeRush AI Hackathon", "100+ DSA Problems Solved"]
 }
 
@@ -106,26 +107,26 @@ anushka@dev:~$ echo $MOTTO
     <td align="center" width="50%">
       <b>🎨 Frontend</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" alt="Frontend" /><br/>
-      <sub>React.js · Thymeleaf · HTML5 · CSS3</sub>
+      <sub>React.js · Thymeleaf · Bootstrap 5 · HTML5 · CSS3</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>⚙️ Backend & Frameworks</b><br/><br/>
+      <b>⚙️ Backend & Testing</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=spring,nodejs,maven&theme=dark" alt="Backend" /><br/>
-      <sub>Spring Boot · Spring Security · Spring Data JPA<br/>Servlets/JSP · JDBC · REST APIs</sub>
+      <sub>Spring Boot 3 · Spring Security 6 · Spring Data JPA<br/>REST APIs · OpenAPI / Swagger · JUnit 5 · Mockito · MockMvc</sub>
     </td>
     <td align="center">
       <b>☁️ Databases & Cloud</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=mysql,firebase,gcp&theme=dark" alt="Databases and Cloud" /><br/>
-      <sub>MySQL · Firestore · Firebase Auth · Google Cloud</sub>
+      <sub>MySQL · H2 · Firestore · Firebase Auth · Google Cloud</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <b>🧰 Tools & Deployment</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" /><br/>
-      <sub>Apache Tomcat · Render · Railway</sub>
+      <img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" alt="Tools" /><br/>
+      <sub>Docker · Apache Tomcat · Render · Railway · Filess.io</sub>
     </td>
     <td align="center">
       <b>🧠 Core CS</b><br/><br/>
@@ -145,19 +146,22 @@ anushka@dev:~$ echo $MOTTO
 
 <div align="center">
 
-<sub>Full-stack academic management platform with role-based security, multi-course enrollment, and an institutional analytics dashboard.</sub>
+<sub>Full-stack academic management platform featuring <b>RBAC</b> (Admin & Student Portals), <b>/api/v1 REST APIs</b> with <b>Swagger UI</b>, multi-course enrollment, <b>22 automated tests</b>, and a modern glassmorphism UI — containerized with Docker and deployed live.</sub>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Java_21-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5A0" alt="Java 21" />
 <img src="https://img.shields.io/badge/Spring_Boot_3-0D1117?style=for-the-badge&logo=springboot&logoColor=00D9F5" alt="Spring Boot 3" />
 <img src="https://img.shields.io/badge/Spring_Security_6-0D1117?style=for-the-badge&logo=springsecurity&logoColor=7B2FF7" alt="Spring Security 6" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&color=F107A3" alt="Spring Data JPA" />
+<img src="https://img.shields.io/badge/OpenAPI_/_Swagger-0D1117?style=for-the-badge&logo=swagger&logoColor=00F5A0" alt="Swagger UI" />
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00D9F5" alt="MySQL" />
-<img src="https://img.shields.io/badge/Thymeleaf-0D1117?style=for-the-badge&logo=thymeleaf&logoColor=00F5A0" alt="Thymeleaf" />
+<img src="https://img.shields.io/badge/JUnit_5-0D1117?style=for-the-badge&logo=junit5&logoColor=F107A3" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00D9F5" alt="Docker" />
 
 <br/><br/>
 
+<a href="https://student-management-system-e4xl.onrender.com/"><img src="https://img.shields.io/badge/%E2%97%8F_LIVE_DEMO-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Live Demo" /></a>
+<a href="https://student-management-system-e4xl.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/SWAGGER_API_DOCS-7B2FF7?style=for-the-badge&logo=swagger&logoColor=00F5A0&labelColor=0D1117" alt="Swagger UI" /></a>
 <a href="https://github.com/anushka-1807/student-management-system"><img src="https://img.shields.io/badge/SOURCE_CODE-00D9F5?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Source Code" /></a>
 
 </div>
@@ -166,17 +170,24 @@ anushka@dev:~$ echo $MOTTO
 
 ```mermaid
 flowchart LR
-    UI["Thymeleaf UI<br/>Enrollment & Analytics"] --> SEC{"Spring Security 6<br/>BCrypt · Session · CSRF"}
-    SEC --> CTRL["Controller Layer<br/>Jakarta Bean Validation"]
-    CTRL --> SVC["Service Layer<br/>Tuition Calc · ModelMapper · DTOs"]
-    SVC --> REPO["Spring Data JPA<br/>Server-side Pagination"]
-    REPO --> DB[("MySQL<br/>Students · Courses · Enrollments")]
+    WEB["Thymeleaf UI<br/>Arctic Slate Glass"] --> SEC{"Spring Security 6<br/>Dual Filter Chains · RBAC"}
+    API["REST Clients<br/>Swagger UI · OpenAPI 3"] --> SEC
+    SEC -->|Form + CSRF| MVC["MVC Controllers<br/>Admin & Student Portals"]
+    SEC -->|Stateless HTTP Basic| REST["REST Controllers<br/>/api/v1/**"]
+    MVC --> SVC["Transactional Services<br/>DTOs · Validation · ModelMapper"]
+    REST --> SVC
+    SVC --> REPO["Spring Data JPA<br/>JPQL · Two-Step Pagination"]
+    REPO --> DB[("MySQL 8.0 / H2<br/>Unique Constraints")]
 ```
 
-- 🔐 **Spring Security 6** with **BCrypt** password hashing, session management, and **CSRF** protection for role-based admin access
-- 🧮 **Multi-course enrollment engine** featuring real-time client-side tuition calculation and automatic student summaries
-- 📊 **Analytics dashboard** surfacing institutional KPIs, top-performing courses, and recent enrollments with **server-side pagination**
-- 🧱 Clean **Controller → Service → Repository → DTO** layered architecture with **Jakarta Bean Validation** and **ModelMapper**
+- 🔐 **Spring Security 6 RBAC with dual filter chains** — form login + CSRF for the Web UI (`ADMIN` & `STUDENT` portals with self-service profile editing) and stateless HTTP Basic auth for `/api/v1/**` with structured JSON `401` / `403` errors
+- 📘 **Documented REST API & Swagger UI** — full CRUD, search, status toggle, enrollment, and analytics endpoints with interactive OpenAPI 3 docs and a dedicated `ApiExceptionHandler`
+- 🔎 **Search, filtering & soft-delete workflows** — case-insensitive keyword search, Active/Inactive status filters with pagination preservation, deactivate/reactivate toggles, and course unenrollment
+- ⚡ **Query & data integrity hardening** — DB-level unique constraint (`uk_enrollment_student_course`), JPQL `GROUP BY` dashboard analytics, and two-step ID pagination + `JOIN FETCH` to avoid Hibernate in-memory pagination
+- 🧪 **22 passing automated tests** — JUnit 5, Mockito, and Spring Security `MockMvc` integration tests running cleanly on an **H2** in-memory database (no local MySQL required)
+- 🐳 **Cloud-ready Docker deployment** — multi-stage Java 21 Alpine build with container-aware JVM memory tuning and externalized secrets, live on **Render + Filess.io**
+
+<sub>⏳ <i>Note: Hosted on Render's free tier — first load after inactivity may take ~30–60s to wake up.</i></sub>
 
 ---
 
