@@ -159,7 +159,6 @@ anushka@dev:~$ echo $MOTTO
 <br/><br/>
 
 <a href="https://student-management-system-e4xl.onrender.com/"><img src="https://img.shields.io/badge/%E2%97%8F_LIVE_DEMO-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Live Demo" /></a>
-<a href="https://student-management-system-e4xl.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/SWAGGER_API_DOCS-7B2FF7?style=for-the-badge&logo=swagger&logoColor=00F5A0&labelColor=0D1117" alt="Swagger UI" /></a>
 <a href="https://github.com/anushka-1807/student-management-system"><img src="https://img.shields.io/badge/SOURCE_CODE-00D9F5?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Source Code" /></a>
 
 </div>
